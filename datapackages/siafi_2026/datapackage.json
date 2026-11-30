@@ -14,10 +14,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:6c7c22ca17c4899d74b630b15c97f6ffcdee193122c810975d652d484d7cc0c3",
-      "bytes": 136413,
+      "hash": "sha256:db44b0112c3d377195ba30d3c82f20178754d94577a5f2a6018bee28f5e23ab9",
+      "bytes": 136630,
       "fields": 11,
-      "rows": 8747,
+      "rows": 8762,
       "schema": {
         "fields": [
           {
@@ -80,12 +80,12 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-11-27T19:18:02",
+  "updated_at": "2026-11-30T23:04:43",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-armazem-siafi-2026",
     "ref": "main",
-    "sha": "024971b0b27a4059916c59ffafbeddaf5ae3b42a"
+    "sha": "3a16424a5a9452b7700bcfdbb0ca328190468de4"
   }
 }
