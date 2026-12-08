@@ -106,12 +106,12 @@
       }
     }
   ],
-  "updated_at": "2026-12-04T17:38:16",
+  "updated_at": "2026-12-07T22:23:23",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-reestimativa-2026",
     "ref": "main",
-    "sha": "1109330b37b7aa5cda5dc66da483ef5f7f12659b"
+    "sha": "cea716288e14300b83facd055b37e7e9c0fe50c7"
   }
 }
