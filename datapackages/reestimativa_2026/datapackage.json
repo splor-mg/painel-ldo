@@ -11,10 +11,10 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:45c530e3fbfec7da4c4ac736d4d61356f1671b756dbae2c9ef9088e300c59328",
-      "bytes": 5160692,
+      "hash": "sha256:f9fb33075dcbf5fc4a4471ccf2533e8536898b7a85ea87c15f42492942ba2bcd",
+      "bytes": 5180670,
       "fields": 17,
-      "rows": 25409,
+      "rows": 25424,
       "schema": {
         "fields": [
           {
@@ -106,12 +106,12 @@
       }
     }
   ],
-  "updated_at": "2026-12-12T02:02:18",
+  "updated_at": "2026-12-15T05:59:22",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-reestimativa-2026",
     "ref": "main",
-    "sha": "ba3557cfeec433f3375dd74a4ed65dd4a6bb7411"
+    "sha": "e918f900ee2f983a9f44d40d59cea6827851c678"
   }
 }
